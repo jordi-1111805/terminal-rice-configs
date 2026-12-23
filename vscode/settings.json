@@ -1,0 +1,135 @@
+{
+    "workbench.colorCustomizations": {
+    "editor.background": "#202D32",
+    "editor.foreground": "#D4D5CF",
+    "editorCursor.foreground": "#E9C9A8",
+    "editor.selectionBackground": "#52666A",
+    "editor.selectionForeground": "#F1E6D9",
+    "editor.lineHighlightBackground": "#29383D",
+    "editorLineNumber.foreground": "#627478",
+    "editorLineNumber.activeForeground": "#E9C9A8",
+    "editorIndentGuide.background1": "#35454A",
+    "editorIndentGuide.activeBackground1": "#52666A",
+
+    "sideBar.background": "#1B272B",
+    "sideBar.foreground": "#D4D5CF",
+    "sideBar.border": "#35454A",
+    "sideBarSectionHeader.background": "#1B272B",
+
+    "activityBar.background": "#172226",
+    "activityBar.foreground": "#E9C9A8",
+    "activityBar.inactiveForeground": "#819AA9",
+    "activityBar.activeBorder": "#E9C9A8",
+    "activityBarBadge.background": "#E9C9A8",
+    "activityBarBadge.foreground": "#202D32",
+
+    "titleBar.activeBackground": "#172226",
+    "titleBar.activeForeground": "#D4D5CF",
+    "titleBar.inactiveBackground": "#172226",
+
+    "editorGroupHeader.tabsBackground": "#1B272B",
+    "tab.activeBackground": "#202D32",
+    "tab.activeForeground": "#E9C9A8",
+    "tab.activeBorderTop": "#E9C9A8",
+    "tab.inactiveBackground": "#1B272B",
+    "tab.inactiveForeground": "#819AA9",
+    "tab.border": "#1B272B",
+
+    "statusBar.background": "#172226",
+    "statusBar.foreground": "#D4D5CF",
+    "statusBar.debuggingBackground": "#D4A85E",
+    "statusBar.debuggingForeground": "#202D32",
+
+    "panel.background": "#202D32",
+    "panel.border": "#35454A",
+
+    "list.activeSelectionBackground": "#35494E",
+    "list.activeSelectionForeground": "#F1E6D9",
+    "list.hoverBackground": "#29383D",
+    "list.inactiveSelectionBackground": "#2B3B40",
+
+    "input.background": "#29383D",
+    "input.foreground": "#D4D5CF",
+    "input.border": "#35454A",
+    "dropdown.background": "#29383D",
+
+    "button.background": "#8EB4AE",
+    "button.foreground": "#202D32",
+    "button.hoverBackground": "#A4CBC2",
+
+    "focusBorder": "#8EB4AE",
+    "selection.background": "#52666A",
+    "scrollbar.shadow": "#172226",
+
+    "editorError.foreground": "#DB928C",
+    "editorWarning.foreground": "#D4A85E",
+    "editorInfo.foreground": "#819AA9",
+
+    "gitDecoration.addedResourceForeground": "#91A18D",
+    "gitDecoration.modifiedResourceForeground": "#D4A85E",
+    "gitDecoration.deletedResourceForeground": "#C17D79",
+    "gitDecoration.untrackedResourceForeground": "#A9B99F",
+    "gitDecoration.ignoredResourceForeground": "#627478",
+
+    "terminal.background": "#202D32",
+    "terminal.foreground": "#D4D5CF",
+    "terminalCursor.foreground": "#E9C9A8",
+    "terminal.selectionBackground": "#52666A",
+
+    "terminal.ansiBlack": "#202D32",
+    "terminal.ansiRed": "#C17D79",
+    "terminal.ansiGreen": "#91A18D",
+    "terminal.ansiYellow": "#D4A85E",
+    "terminal.ansiBlue": "#819AA9",
+    "terminal.ansiMagenta": "#A995A8",
+    "terminal.ansiCyan": "#8EB4AE",
+    "terminal.ansiWhite": "#D4D5CF",
+
+    "terminal.ansiBrightBlack": "#526064",
+    "terminal.ansiBrightRed": "#DB928C",
+    "terminal.ansiBrightGreen": "#A9B99F",
+    "terminal.ansiBrightYellow": "#E9C9A8",
+    "terminal.ansiBrightBlue": "#A5BBC8",
+    "terminal.ansiBrightMagenta": "#C3AFC1",
+    "terminal.ansiBrightCyan": "#A4CBC2",
+    "terminal.ansiBrightWhite": "#F1E6D9"
+},
+"editor.tokenColorCustomizations": {
+    "comments": "#829397",
+    "strings": "#A9B99F",
+    "keywords": "#C3AFC1",
+    "functions": "#A5BBC8",
+    "variables": "#D4D5CF",
+    "numbers": "#D4A85E",
+    "types": "#E9C9A8",
+    "textMateRules": [
+        {
+            "scope": "constant.language",
+            "settings": {
+                "foreground": "#DB928C"
+            }
+        },
+        {
+            "scope": "keyword.operator",
+            "settings": {
+                "foreground": "#8EB4AE"
+            }
+        },
+        {
+            "scope": "comment",
+            "settings": {
+                "fontStyle": "italic"
+            }
+        }
+    ]
+},
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "editor.cursorBlinking": "expand",
+    "git.autofetch": true,
+    "explorer.confirmDelete": false
+}
