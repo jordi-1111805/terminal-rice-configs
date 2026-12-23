@@ -1,0 +1,32 @@
+
+# FIELDSTATION DUSK — Central palette
+
+background = #202D32
+foreground = #D4D5CF
+cursor-color = #E9C9A8
+selection-background = #52666A
+selection-foreground = #F1E6D9
+
+# Standard ANSI colors
+palette = 0=#202D32
+palette = 1=#C17D79
+palette = 2=#91A18D
+palette = 3=#D4A85E
+palette = 4=#819AA9
+palette = 5=#A995A8
+palette = 6=#8EB4AE
+palette = 7=#D4D5CF
+
+# Bright ANSI colors
+palette = 8=#526064
+palette = 9=#DB928C
+palette = 10=#A9B99F
+palette = 11=#E9C9A8
+palette = 12=#A5BBC8
+palette = 13=#C3AFC1
+palette = 14=#A4CBC2
+palette = 15=#F1E6D9
+
+background-opacity = 0.75
+
+background-blur-radius = 40
